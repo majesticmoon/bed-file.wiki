@@ -20,5 +20,5 @@ and the alignment was as follows
 
 We can see C2213G is located on exon 4, however, it is on the 3'UTR region.
 
-as we can see 
+
  
